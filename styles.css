@@ -36,3 +36,6 @@ form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contai
 
 /* v2.7 */
 .confirm-panel p{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* v2.8 */
+.record-payment>form>h2{display:none}.record-payment>form{margin-top:12px}
