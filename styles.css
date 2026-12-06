@@ -24,3 +24,6 @@ input:disabled,input[readonly]{background:#edf0f4;color:#526477}input[readonly]{
 
 /* v2.3 */
 form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contain}
+
+/* v2.4 */
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none;width:0;height:0}.schedule-scroll,.payment-table-wrap,.overview-list{overscroll-behavior:contain}.schedule-scroll{max-height:280px;overflow:auto}.payment-table-wrap{max-height:320px;overflow:auto}.scroll-hint{display:block;text-align:center;color:#667386;font-size:11px;min-height:14px}.period-lines{white-space:pre-line;overflow-wrap:anywhere}.payment-table td,.payment-table th{vertical-align:top}.payment-table td small.period-lines{white-space:pre-line}.overview-row{align-items:flex-start}textarea[readonly]{min-height:76px;resize:none;background:#edf0f4;color:#526477;line-height:1.45}textarea:disabled{background:#edf0f4;color:#526477}
