@@ -21,3 +21,6 @@ form button:disabled{opacity:1;background:#e5e9ee;color:#667386;border-color:#dc
 
 /* v2.2 */
 input:disabled,input[readonly]{background:#edf0f4;color:#526477}input[readonly]{font-size:16px}
+
+/* v2.3 */
+form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contain}
