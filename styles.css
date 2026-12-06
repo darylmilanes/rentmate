@@ -33,3 +33,6 @@ form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contai
 
 /* v2.6 */
 .refund-total{font-weight:700;font-size:16px;margin:12px 0}
+
+/* v2.7 */
+.confirm-panel p{white-space:pre-wrap;overflow-wrap:anywhere}
