@@ -18,3 +18,6 @@ main{padding-bottom:32px}.header-actions{display:flex;flex-wrap:nowrap;gap:2px;a
 form button:disabled{opacity:1;background:#e5e9ee;color:#667386;border-color:#dce2e9;cursor:default}label[hidden]{display:none}input[type=month]{min-width:0;max-width:100%;appearance:none;-webkit-appearance:none;text-align:left}input[type=month]::-webkit-date-and-time-value{text-align:left;display:flex;align-items:center;height:46px} 
 
 .confirm-overlay{position:fixed;inset:0;z-index:9999;background:#10243e80;display:grid;place-items:center;padding:16px;touch-action:manipulation}.confirm-panel{width:100%;max-width:420px;background:white;border:1px solid #dce2e9;border-radius:24px;padding:22px;color:#17365d;overflow-wrap:anywhere}.confirm-panel button{pointer-events:auto;touch-action:manipulation}.confirm-panel h2{margin-top:0}
+
+/* v2.2 */
+input:disabled,input[readonly]{background:#edf0f4;color:#526477}input[readonly]{font-size:16px}
