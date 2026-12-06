@@ -11,7 +11,7 @@ const field=(p,label,type='text')=>{const l=el('label',label,p),i=document.creat
 const form=(p,title,fields,fn)=>{const f=el('form','',p);el('h2',title,f);const inputs=fields.map(([l,t])=>field(f,l,t));const b=el('button','Save',f);b.type='submit';f.onsubmit=run(async()=>{b.disabled=true;try{await fn(...inputs.map(i=>i.value));f.reset();msg('Saved.')}finally{b.disabled=false}});return f};
 const money=n=>new Intl.NumberFormat('en-PH',{style:'currency',currency:'PHP'}).format(n/100);
 const cents=v=>{const n=Math.round(Number(v)*100);if(!Number.isSafeInteger(n)||n<=0)throw Error('Enter a positive amount.');return n};
-const email=code=>{const parts=code.trim().split(':');if(parts.length!==2||!/^[a-z0-9]{8,40}$/.test(parts[0])||parts[1].length<16)throw Error('Invalid access code.');return [parts[0]+'@rentmate.invalid',parts[1]]};
+const email=code=>{const parts=code.trim().split(':');if(parts.length!==2||!/^[a-z0-9]{8,40}$/.test(parts[0])||parts[1].length===0)throw Error('Invalid access code.');return [parts[0]+'@rentmate.invalid',parts[1]]};
 if(!config.apiKey){main.replaceChildren();el('h1','Setup required');el('p','Add your Firebase web configuration before signing in.');}else{
 const app=initializeApp(config),auth=getAuth(app),db=getFirestore(app);let epoch=0;
 const ref=(...p)=>doc(db,...p), list=async(...p)=>(await getDocsFromServer(collection(db,...p))).docs.map(d=>({id:d.id,...d.data()}));
