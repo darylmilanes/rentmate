@@ -13,3 +13,6 @@ main{padding-bottom:32px}.header-actions{display:flex;flex-wrap:nowrap;gap:2px;a
 
 /* v1.9 */
 .lease-summary p{font-size:13px;margin:7px 0}.lease-summary h2{margin:0 0 8px}.schedule-scroll{max-height:280px;overflow:auto}.schedule-scroll .overview-row span{white-space:normal}.period-action{background:transparent;color:#17365d;border:0;padding:3px;margin:0;font-size:11px;min-height:44px;text-decoration:underline}.lease-summary details{padding:8px;margin-bottom:0}.lease-summary section{margin-bottom:0}
+
+/* v2.1 */
+form button:disabled{opacity:1;background:#e5e9ee;color:#667386;border-color:#dce2e9;cursor:default}label[hidden]{display:none}input[type=month]{min-width:0;max-width:100%;appearance:none;-webkit-appearance:none;text-align:left}input[type=month]::-webkit-date-and-time-value{text-align:left;display:flex;align-items:center;height:46px} 
