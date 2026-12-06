@@ -39,3 +39,6 @@ form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contai
 
 /* v2.8 */
 .record-payment>form>h2{display:none}.record-payment>form{margin-top:12px}
+
+/* v2.9 */
+.tenant-greeting{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 12px}.tenant-greeting h1{margin:0;min-width:0;overflow-wrap:anywhere;flex:1}.tenant-greeting .tenant-menu{position:static;flex-shrink:0;white-space:nowrap;margin:0;min-height:44px;padding:8px 14px;font-size:14px}.tenant-content>.lease-summary{margin-top:0;margin-bottom:10px}.tenant-content>.payment-history{margin-top:10px}.tenant-payment-history h2{margin:0 0 8px}.tenant-payment-history>p{margin:0 0 8px}.tenant-payment-history .payment-table-wrap{max-height:560px;max-height:clamp(400px,65dvh,680px);overflow:auto}.tenant-payment-history thead th{position:sticky;top:0;background:white;z-index:1}.payment-table .transaction-payment td:nth-child(2),.payment-table .transaction-payment td:nth-child(3){color:#245b91}.payment-table .transaction-deduction td:nth-child(2),.payment-table .transaction-deduction td:nth-child(3){color:#a13b3b}.payment-table .transaction-voided{color:#667386}
