@@ -54,3 +54,6 @@ form button:disabled{cursor:default} .confirm-overlay{overscroll-behavior:contai
 
 /* v2.9.4 payment QR downloads */
 .payment-qr-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.payment-qr-actions a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 8px;border:1px solid #d8e0ea;border-radius:999px;color:#17365d;background:#f6f8fb;font-size:13px;font-weight:600;text-decoration:none;box-sizing:border-box}.payment-qr-actions a svg{flex-shrink:0}.payment-qr-actions a:focus-visible{outline:2px solid #4a90e2;outline-offset:2px}
+
+/* v2.9.5 */
+.building-rules-summary h3{font-size:15px;margin:16px 0 6px}.building-rules-summary ul{padding-left:20px;margin:0 0 10px}.building-rules-summary li{font-size:14px;line-height:1.45;margin:5px 0}.building-rules-download{display:block;padding:12px;border-radius:12px;background:#edf3fa;color:#17365d;font-weight:600;text-align:center;margin-top:16px}.tenant-drawer button{white-space:normal;overflow-wrap:break-word}
